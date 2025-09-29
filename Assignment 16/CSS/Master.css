@@ -1,0 +1,176 @@
+.parent {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    position: absolute;
+    left: calc(50% - 50px);
+    top: calc(50% - 50px);
+}
+
+.E {
+    width: 50px;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.col {
+    width: 20px;
+    height: 100px;
+    background-color: #333;
+}
+
+.col1 {
+    width: 20px;
+    height: 80px;
+    background-color: #333;
+}
+
+.row1 {
+    width: 50px;
+    height: 20px;
+    background-color: #333;
+}
+
+.one,
+.two,
+.three {
+    width: 30px;
+    height: 20px;
+    background-color: #333;
+    position: absolute;
+    left: 15px;
+}
+
+.one {
+    align-self: flex-start;
+}
+
+.square {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background-color: orange;
+    animation-name: first;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    z-index: 9;
+}
+
+.square1 {
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    width: 10px;
+    height: 10px;
+    background-color: orange;
+    animation-name: second;
+    animation-delay: 6s;
+    animation-duration: 8.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    
+}
+
+.two {
+    align-self: center;
+}
+
+.three {
+    align-self: flex-end;
+}
+
+.L {
+    width: 50px;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+}
+
+@keyframes first {
+    0% {
+        right: 5px;
+        top: 5px;
+    }
+    10% {
+        transform: translateX(-25px) translateY(0px);
+    }
+    15% {
+        transform: translateX(-25px) translateY(40px);
+    }
+    30% {
+        transform: translateY(40px) translateX(3px);
+    }
+    35% {
+        transform: translateY(40px) translateX(-25px);
+    }
+    40% {
+        transform: translateX(-25px) translateY(80px);
+    }
+    50% {
+        transform: translateX(3px) translateY(80px);
+    }
+    60% {
+        transform: translateX(-25px) translateY(80px);
+    }
+    70% {
+        transform: translateX(-25px) translateY(0px);
+    }
+    75% {
+        transform: translateX(0px);
+    }
+    90% {
+        transform: translateX(0px);
+    }
+
+}
+
+@keyframes second {
+    0% {
+       right: 5px;
+       bottom: 5px; 
+    }
+    5% {
+        transform: translateX(-30px);
+    }
+    10% {
+        transform: translateX(-30px) translateY(-80px);
+    }
+    25% {
+        transform: translateX(-30px) translateY(-80px);
+    }
+    50% {
+        transform: translateX(-30px) translateY(-80px);
+        opacity: 0;
+    }
+    60% {
+        opacity: 0;
+    }
+    70% {
+        transform: translateX(-30px) translateY(0px);
+        opacity: 0;
+    }
+    80%{
+        transform: translateX(0px) translateY(0px);
+        opacity: 0;
+    }
+    90% {
+        opacity: 0;
+    }
+    95% {
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0px) translateY(0px);
+    }
+    
+}
+

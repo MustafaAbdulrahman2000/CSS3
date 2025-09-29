@@ -1,0 +1,29 @@
+div {
+    width: 400px;
+    height: 400px;
+    background-image: url(https://elzero.org/wp-content/uploads/2021/02/css-assignment-5-8.png);
+    background-repeat: no-repeat;
+    background-color: red;
+}
+
+.assign-4-shape-1 {
+    background-size: 80% 80%;
+    background-color: aqua;
+}
+
+.assign-4-shape-2 {
+    background-size: 80% 100%;
+    background-position: 100% 0%;
+}
+
+.assign-4-shape-3 {
+    background-size: 100% 80%;
+    background-position: 0% 100%;
+    background-color: blueviolet;
+}
+
+.assign-4-shape-4 {
+    background-size: 50% 50%;
+    background-position: 100% 100%;
+    background-color: rgb(43, 226, 73);
+}

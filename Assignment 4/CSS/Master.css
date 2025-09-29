@@ -1,0 +1,13 @@
+div {
+    max-height: 45px;
+    max-width: 400px;
+    width: fit-content;
+    background-color: brown;
+    color: white;
+    margin: 30px;
+    padding: 10px ;
+    overflow: hidden;
+    
+    
+}
+

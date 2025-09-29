@@ -1,0 +1,30 @@
+div {
+    background-color: lightgrey;
+
+    padding: 30px;
+    margin: 50px;
+
+    outline-color: lightgrey;
+    outline-width: 20px;
+    outline-style: solid ;
+
+    font-size: 30px;
+    
+    width: 400px;
+}
+
+.e1 {
+    border-width: 0 0 0 10px;
+    border-style: solid;
+    border-color: deeppink;
+}
+
+.e2 {
+    visibility: hidden;
+}
+
+.e3 {
+    border-width: 0 0 0 10px;
+    border-style: solid;
+    border-color: teal;
+}

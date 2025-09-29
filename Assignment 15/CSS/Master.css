@@ -1,0 +1,45 @@
+div {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    top: calc(50% - 100px);
+    left: calc(50% - 100px);
+    transform-style: preserve-3d;
+    transition-property: transform;
+    transition-duration: 1s;
+    transform-origin: center center;
+}
+
+div:hover {
+    transform: rotateX(-180deg);
+}
+
+div::before {
+    content: "Front";
+    width: 180px;
+    height: 180px;
+    background-color: crimson;
+    position: absolute;
+    top: calc(50% - 90px);
+    left: calc(50% - 90px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+}
+
+div::after {
+    content: "Back";
+    width: 180px;
+    height: 180px;
+    background-color: cornflowerblue;
+    position: absolute;
+    top: calc(50% - 90px);
+    left: calc(50% - 90px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform:rotateX(180deg);
+    backface-visibility: hidden;
+}

@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #EEE;
+}
+
+.grid {
+    background-color: #EEE;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    grid-template-rows: repeat(4, auto);
+    gap: 10px;
+    grid-template-areas: "first first second third" 
+    "four five five third" 
+    "four six six third"
+    "seven eight nine ten";
+}
+
+.grid div{
+    border-bottom: 2px solid rgb(255, 73, 41);
+    position: relative;
+}
+
+.one,
+.two {
+    grid-area: first;
+    aspect-ratio: 2/1;
+    background-color: white;
+}
+
+.four,
+.eight,
+.twelve {
+    grid-area: third;
+    aspect-ratio: 1/4.33;
+    background-color: black;
+} 
+
+.six,
+.seven {
+    grid-area: five;
+    aspect-ratio: 2/1.7;
+    background-color: black;
+}
+
+.ten,
+.eleven {
+    grid-area: six;
+    aspect-ratio: 2/1.5;
+    background-color: white;
+}
+
+.five,
+.nine {
+    grid-area: four;
+    aspect-ratio: 1/3.283;
+    background-color: white;
+}
+
+.three {
+    grid-area: second;
+    aspect-ratio: 2/2.03;
+    background-color: white;
+}
+
+.thirteen,
+.fourteen,
+.fifteen,
+.sixteen {
+    aspect-ratio: 2/2;
+}
+
+.thirteen {
+    grid-area: seven;
+    background-color: white;
+}
+
+.fourteen {
+    grid-area: eight;
+    background-color: black;
+}
+
+.fifteen {
+    grid-area: nine;
+    background-color: white;
+}
+
+.sixteen {
+    grid-area: ten;
+    background-color: white;
+}
+
+.two,
+.three,
+.twelve,
+.nine,
+.seven,
+.thirteen,
+.fifteen,
+.sixteen,
+.fourteen  {
+    display: grid;
+    grid-template-areas: "name"
+    "pos"
+    "bla"
+    "tla";
+    gap: 10px;
+    justify-content: space-around;
+    
+}
+
+
+
+.o,
+.th {
+    font-weight: bold;
+}
+
+.t{
+    font-weight: bold;
+    color: rgb(160, 156, 156);
+}
+
+.o {
+    grid-area: name;
+}
+
+.t {
+    grid-area: pos;
+}
+
+.th {
+    grid-area: bla;
+}
+
+.f {
+    grid-area: tla;
+}
+
+
+.o1,
+.th1 {
+    font-weight: bold;
+    color: white;
+}
+
+.t1{
+    font-weight: bold;
+    color: rgb(160, 156, 156);
+}
+
+.f1 {
+    color: white;
+}
